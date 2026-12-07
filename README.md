@@ -1,4 +1,4 @@
-# 影像處理與生成式 AI 實作
+# Image Processing with Generative AI
 
 影像處理與生成式人工智慧兩門課程的程式碼練習。
 
