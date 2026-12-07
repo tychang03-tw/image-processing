@@ -5,7 +5,7 @@
 - **影像處理**（`IP_HW*`）：以 MATLAB 為主，練習傳統數位影像處理方法，例如濾波、邊緣偵測、特徵擷取。
 - **生成式人工智慧**（`AI_HW*`）：以 PyTorch / TensorFlow 實作神經網路，主題從影像分類、Semantic Segmentation，一路到 Style Transfer、GAN 與 Diffusion Model。
 
-## 生成式人工智慧（AI_HW）
+## 生成式人工智慧
 
 ### AI_HW1：神經網路基礎與衛星影像分類
 
@@ -89,7 +89,7 @@ Prompt：`A oil painting of a fluffy orange cat`
   <img src="AI_HW5/output.png" width="256">
 </p>
 
-## 影像處理（IP_HW）
+## 影像處理
 
 都以 `F16.tiff` 作為測試影像。
 
